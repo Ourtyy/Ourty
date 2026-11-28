@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/napping-health-study.png
+TITLE: Are Your Naps Trying to Tell You Something?
+DESCRIPTION: A 19-year study found that long, frequent or morning naps may be an early health signal in older adults. Learn what it means and how to take a short, refreshing nap.
+LINK: https://ourtyy.github.io/Ourty/posts/napping-health-study/
+BOARD: Sleep

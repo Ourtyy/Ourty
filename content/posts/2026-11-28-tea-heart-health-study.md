@@ -1,4 +1,5 @@
 ---
+date: 2026-11-28
 title: Is Tea Good for Your Heart? What a Study of 486,000 People Found
 description: A huge new study links regular tea drinking to an 11% lower risk of heart and blood vessel disease. Here's what it means, what it doesn't, and how to enjoy tea.
 category: nutrition

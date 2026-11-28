@@ -1,4 +1,5 @@
 ---
+date: 2026-11-28
 title: Are Long Naps a Warning Sign? What a 19-Year Study Found
 description: A 19-year study linked long, frequent and morning naps in older adults to higher mortality. Here's what it means and how to nap the healthy way.
 category: sleep

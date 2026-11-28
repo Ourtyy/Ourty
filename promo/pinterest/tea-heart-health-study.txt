@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/tea-heart-health-study.png
+TITLE: Is Your Daily Cup of Tea Good for Your Heart?
+DESCRIPTION: A study of almost half a million adults linked regular tea drinking to a healthier heart. Here's what the science really says, plus simple tips for a heart-friendly cuppa.
+LINK: https://ourtyy.github.io/Ourty/posts/tea-heart-health-study/
+BOARD: Nutrition
