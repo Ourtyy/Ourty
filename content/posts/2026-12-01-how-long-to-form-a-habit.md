@@ -1,4 +1,5 @@
 ---
+date: 2026-12-01
 title: How Long Does It Take to Form a Habit? Forget the 21-Day Rule
 description: The 21-day habit rule is a myth. Research suggests most healthy habits take about two months or more. Here's what helps new habits stick in 2027.
 category: habits

@@ -1,4 +1,5 @@
 ---
+date: 2026-12-01
 title: Does Saturated Fat Raise Your Cholesterol? It May Depend on Your Genes
 description: A new Stanford-led study of nearly 21,000 women suggests genes shape how much saturated fat raises LDL cholesterol. Here's what it means for your plate.
 category: nutrition

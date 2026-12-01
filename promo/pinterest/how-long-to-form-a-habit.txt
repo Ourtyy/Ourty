@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/how-long-to-form-a-habit.png
+TITLE: It Takes More Than 21 Days to Build a Habit
+DESCRIPTION: Planning New Year's goals? Science says most healthy habits take about two months to stick. Here's why, and simple tricks to make your new routine feel automatic.
+LINK: https://ourtyy.github.io/Ourty/posts/how-long-to-form-a-habit/
+BOARD: Habits

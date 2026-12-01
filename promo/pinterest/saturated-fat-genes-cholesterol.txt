@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/saturated-fat-genes-cholesterol.png
+TITLE: Why Butter Hits Some People's Cholesterol Harder
+DESCRIPTION: New research suggests your genes may decide how strongly saturated fat raises your cholesterol. Here's what the study found and simple swaps that help everyone's heart.
+LINK: https://ourtyy.github.io/Ourty/posts/saturated-fat-genes-cholesterol/
+BOARD: Nutrition
