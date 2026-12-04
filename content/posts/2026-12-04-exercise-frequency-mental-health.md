@@ -1,4 +1,5 @@
 ---
+date: 2026-12-04
 title: For Your Mental Health, How Often You Exercise May Matter Most
 description: A study of 10,460 students found that exercising often was more consistently linked to lower depression and anxiety than working out hard. Here's how to use it.
 category: fitness

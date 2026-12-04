@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/exercise-frequency-mental-health.png
+TITLE: Exercise Little and Often for a Happier Mind
+DESCRIPTION: New research suggests regular movement may matter more for your mood than intense workouts. Here's what the study found and easy ways to make exercise a feel-good habit.
+LINK: https://ourtyy.github.io/Ourty/posts/exercise-frequency-mental-health/
+BOARD: Fitness

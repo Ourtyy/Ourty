@@ -1,4 +1,5 @@
 ---
+date: 2026-12-04
 title: Can Ultra-Processed Food Change Your Brain? What a New Study Found
 description: Two weeks of ultra-processed food changed how young adults' brains reacted to a milkshake. Here's what the new study shows, what it doesn't, and easy swaps.
 category: nutrition

@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/ultra-processed-food-brain-study.png
+TITLE: Can Junk Food Change Your Brain in Just 2 Weeks?
+DESCRIPTION: A new study found ultra-processed food changed how young brains respond to tasty treats. Here's what the science really says, plus simple, realistic swaps for everyday meals.
+LINK: https://ourtyy.github.io/Ourty/posts/ultra-processed-food-brain-study/
+BOARD: Nutrition
