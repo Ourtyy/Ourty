@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/melatonin-heart-failure-study.png
+TITLE: Is Nightly Melatonin Safe? What a New Study Says
+DESCRIPTION: A study linking long-term melatonin to heart failure is making headlines again. Here's what it really found, why it's not a reason to panic, and gentle, proven ways to sleep better.
+LINK: https://ourtyy.github.io/Ourty/posts/melatonin-heart-failure-study/
+BOARD: Sleep

@@ -1,4 +1,5 @@
 ---
+date: 2026-12-07
 title: Does Turmeric Help Knee Pain? A New Cochrane Review Says Probably Not
 description: A new Cochrane review of 1,245 people found no convincing evidence that turmeric eases knee arthritis pain. Here's what it means and what actually helps.
 category: nutrition

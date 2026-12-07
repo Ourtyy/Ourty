@@ -1,4 +1,5 @@
 ---
+date: 2026-12-07
 title: Melatonin and Heart Failure: What the Study Means for Your Sleep
 description: A study linked long-term melatonin use to a higher risk of heart failure in adults with insomnia. Here's what it really shows and better ways to sleep well.
 category: sleep

@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/turmeric-knee-pain-review.png
+TITLE: Turmeric for Knee Pain: What the New Evidence Says
+DESCRIPTION: Golden lattes and turmeric capsules are everywhere, but does turmeric really ease sore knees? A big new review checked the evidence. Here's what it found and what truly helps achy joints.
+LINK: https://ourtyy.github.io/Ourty/posts/turmeric-knee-pain-review/
+BOARD: Nutrition
