@@ -1,4 +1,5 @@
 ---
+date: 2026-12-10
 title: Does an Irregular Sleep Schedule Affect Your Mood? A New Study
 description: A study of 23,000 smart-ring users linked irregular bedtimes to more depression and anxiety. Here's what it found and how to keep your sleep steady.
 category: sleep

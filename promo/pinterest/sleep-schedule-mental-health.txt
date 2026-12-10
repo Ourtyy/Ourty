@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/sleep-schedule-mental-health.png
+TITLE: Your Sleep Schedule Might Be Affecting Your Mood
+DESCRIPTION: A big new wearable study found that people with irregular sleep times had more symptoms of depression, anxiety and loneliness. Here's what it means and easy ways to keep your sleep steady, even over the holidays.
+LINK: https://ourtyy.github.io/Ourty/posts/sleep-schedule-mental-health/
+BOARD: Sleep

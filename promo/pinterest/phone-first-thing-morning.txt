@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/phone-first-thing-morning.png
+TITLE: Why You Might Want to Skip Your Morning Scroll
+DESCRIPTION: New research links checking social media in the first 30 minutes after waking to higher odds of depression. Here's what the study really shows, plus simple ideas for a calmer, phone-free morning routine.
+LINK: https://ourtyy.github.io/Ourty/posts/phone-first-thing-morning/
+BOARD: Habits

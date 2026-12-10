@@ -1,4 +1,5 @@
 ---
+date: 2026-12-10
 title: Checking Your Phone First Thing in the Morning? What Studies Say
 description: A US study linked scrolling social media within 30 minutes of waking to higher odds of depression. Here's what it means and how to build a calmer morning.
 category: habits
