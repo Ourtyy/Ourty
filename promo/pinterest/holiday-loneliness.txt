@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/holiday-loneliness.png
+TITLE: Small Ways to Feel Less Lonely This Holiday Season
+DESCRIPTION: If the holidays feel lonely, you're far from alone. Discover what the science says about loneliness and your health, plus gentle, practical ways to feel more connected this December.
+LINK: https://ourtyy.github.io/Ourty/posts/holiday-loneliness/
+BOARD: Mind

@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/strength-training-year-of-muscle.png
+TITLE: The Simple Strength Routine Everyone Will Want in 2027
+DESCRIPTION: Strength training is tipped as the top fitness trend for 2027. Learn how much you really need, why muscle matters as you age, and easy ways to start at home with no gym required.
+LINK: https://ourtyy.github.io/Ourty/posts/strength-training-year-of-muscle/
+BOARD: Fitness

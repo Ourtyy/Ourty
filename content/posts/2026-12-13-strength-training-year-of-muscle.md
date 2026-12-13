@@ -1,4 +1,5 @@
 ---
+date: 2026-12-13
 title: Is 2027 the Year of Muscle? How Much Strength Training You Need
 description: Fitness pros say strength training will be 2027's big trend. Here's what the official guidelines recommend and a simple way to start lifting at home.
 category: fitness

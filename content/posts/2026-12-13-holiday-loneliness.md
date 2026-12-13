@@ -1,4 +1,5 @@
 ---
+date: 2026-12-13
 title: Feeling Lonely at Christmas? What Science Says and What Helps
 description: The WHO says 1 in 6 people feel lonely, and the holidays can make it sharper. Here's why loneliness matters for health and small steps that help.
 category: mind
