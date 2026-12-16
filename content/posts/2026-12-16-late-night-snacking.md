@@ -1,4 +1,5 @@
 ---
+date: 2026-12-16
 title: Is Late-Night Snacking Bad for You? What the Science Says
 description: Late-night snacking tops many New Year quit lists. Here's what studies really show about eating late, from blood sugar to hunger, plus simple ways to cut back.
 category: habits

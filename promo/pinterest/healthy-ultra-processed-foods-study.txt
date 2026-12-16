@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/healthy-ultra-processed-foods-study.png
+TITLE: Not All Ultra-Processed Foods Are Bad for You
+DESCRIPTION: A big new study of 200,000 people found that wholegrain bread, cereal and tinned fruit can still be part of a heart-healthy diet. Here's what really matters when you fill your basket.
+LINK: https://ourtyy.github.io/Ourty/posts/healthy-ultra-processed-foods-study/
+BOARD: Nutrition

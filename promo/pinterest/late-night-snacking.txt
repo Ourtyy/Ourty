@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/late-night-snacking.png
+TITLE: Is Late-Night Snacking Really Bad for You?
+DESCRIPTION: Eating late may affect your blood sugar, hunger and sleep. Here's what the research really shows, plus gentle, realistic habits to help you stop raiding the fridge at midnight.
+LINK: https://ourtyy.github.io/Ourty/posts/late-night-snacking/
+BOARD: Habits

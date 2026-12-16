@@ -1,4 +1,5 @@
 ---
+date: 2026-12-16
 title: Are All Ultra-Processed Foods Bad? A 200,000-Person Study Says No
 description: A huge Harvard study suggests overall diet quality matters more than processing. Here's which packaged foods look fine, which don't, and how to shop.
 category: nutrition
