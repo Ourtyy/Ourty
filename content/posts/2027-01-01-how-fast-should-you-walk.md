@@ -1,4 +1,5 @@
 ---
+date: 2027-01-01
 title: How Fast Should You Walk? What a Study of Daily Steps Found
 description: A study of nearly 65,000 adults suggests walking pace matters, not just step count. Here's what 100 steps a minute means for you.
 category: fitness

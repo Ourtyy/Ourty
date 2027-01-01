@@ -1,4 +1,5 @@
 ---
+date: 2027-01-01
 title: Can a Craft Hobby Lift Your Mood? What the Research Says
 description: Knitting, pottery and other "analog hobbies" are booming. Here's what studies really show about crafting, mood and stress, and how to start.
 category: mind

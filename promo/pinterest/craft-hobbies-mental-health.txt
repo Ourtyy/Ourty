@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/craft-hobbies-mental-health.png
+TITLE: Can a Craft Hobby Lift Your Mood?
+DESCRIPTION: Knitting, painting, pottery and more. See what research says about crafting and wellbeing, then find a cosy, screen-free hobby that suits you.
+LINK: https://ourtyy.github.io/Ourty/posts/craft-hobbies-mental-health/
+BOARD: Mind

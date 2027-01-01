@@ -1,0 +1,5 @@
+PIN IMAGE: content/pins/how-fast-should-you-walk.png
+TITLE: How Fast Should You Walk for Your Health?
+DESCRIPTION: Steps matter, but pace may too. See what a large walking study found, how to check your speed without a gadget, and easy ways to walk a bit brisker.
+LINK: https://ourtyy.github.io/Ourty/posts/how-fast-should-you-walk/
+BOARD: Fitness
